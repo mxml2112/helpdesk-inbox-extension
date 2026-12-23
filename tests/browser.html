@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tests: running</title>
+  <link rel="icon" href="data:,">
+  <style>
+    body { margin: 24px; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1c2733; }
+    h1 { font-size: 18px; }
+    pre { padding: 12px; border: 1px solid #dfe4ea; border-radius: 6px; background: #f4f6f8; white-space: pre-wrap; }
+    #verdict[data-status="passed"] { color: #1f5b3f; }
+    #verdict[data-status="failed"] { color: #9b1c1c; }
+  </style>
+</head>
+<body>
+  <h1>Helpdesk Inbox Extension: browser test runner</h1>
+  <p>
+    Serve the repository over http (<code>python tools/serve.py</code>) and open this page.
+    It runs every case file, including the DOM cases that Node skips.
+  </p>
+  <p id="verdict" role="status" data-status="running"><strong>Running...</strong></p>
+  <h2>Machine-readable result</h2>
+  <pre id="result" data-status="running"></pre>
+  <h2>Log</h2>
+  <pre id="log"></pre>
+  <script type="module" src="run-browser.js"></script>
+</body>
+</html>

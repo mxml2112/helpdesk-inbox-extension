@@ -1,0 +1,35 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    name: Unit tests (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      # No install step: the project has no dependencies.
+      - name: Run the pure test cases
+        run: node tests/run-node.mjs
+
+  repo-checks:
+    name: Manifest and demo copies
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Standard library only; the runner image ships Python 3.
+      - name: Manifest is valid MV3 and docs/ matches its sources
+        run: python3 tools/check_repo.py

@@ -1,0 +1,137 @@
+/* Row markers added by core/decorate.js. Every selector is prefixed. */
+
+[data-hie-bucket="act_now"] > :first-child {
+  box-shadow: inset 4px 0 0 #a3310a;
+}
+
+[data-hie-bucket="act_now"] > * {
+  background-color: #fff8f0;
+}
+
+[data-hie-bucket="unreadable"] > :first-child {
+  box-shadow: inset 4px 0 0 #7a7a7a;
+}
+
+[data-hie-focus] > * {
+  outline: 2px solid #17424d;
+  outline-offset: -2px;
+}
+
+.hie-chip {
+  /* Block-level and shrink-wrapped: the marker always sits on its own line. */
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  margin: 4px 0 0;
+  padding: 1px 8px 1px 6px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font: 600 11.5px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  letter-spacing: 0;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: default;
+}
+
+.hie-chip-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hie-chip-detail {
+  font-weight: 400;
+  padding-left: 6px;
+  border-left: 1px solid currentColor;
+}
+
+.hie-chip[data-hie-kind="act_now"] {
+  background: #a3310a;
+  border-color: #a3310a;
+  color: #ffffff;
+}
+
+.hie-chip[data-hie-kind="waiting_customer"] {
+  background: #eef2f6;
+  border-color: #b9c5d1;
+  color: #2f4254;
+}
+
+.hie-chip[data-hie-kind="waiting_engineering"] {
+  background: #efecfb;
+  border-color: #c2b8ec;
+  color: #40308a;
+}
+
+.hie-chip[data-hie-kind="scheduled"] {
+  background: #e8f3ee;
+  border-color: #a9cdbb;
+  color: #1f5b3f;
+}
+
+.hie-chip[data-hie-kind="unreadable"] {
+  background: #ffffff;
+  border: 1px dashed #7a7a7a;
+  color: #4a4a4a;
+}
+
+/* One shape per bucket, so the marker can be told apart without colour. */
+.hie-mark {
+  flex: none;
+  box-sizing: border-box;
+  width: 9px;
+  height: 9px;
+  border: 2px solid currentColor;
+}
+
+.hie-mark[data-hie-kind="act_now"] {
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.hie-mark[data-hie-kind="waiting_customer"] {
+  border-radius: 50%;
+}
+
+.hie-mark[data-hie-kind="waiting_engineering"] {
+  width: 8px;
+  height: 8px;
+  transform: rotate(45deg);
+}
+
+.hie-mark[data-hie-kind="scheduled"] {
+  border-radius: 1px;
+}
+
+.hie-mark[data-hie-kind="unreadable"] {
+  border-style: dashed;
+  border-width: 1px;
+  border-radius: 50%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hie-chip[data-hie-kind="act_now"] {
+    animation: hie-arrive 240ms ease-out 1;
+  }
+
+  @keyframes hie-arrive {
+    from {
+      opacity: 0;
+      transform: translateX(-4px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@media (forced-colors: active) {
+  .hie-chip {
+    border: 1px solid CanvasText;
+  }
+
+  [data-hie-bucket="act_now"] > :first-child {
+    border-left: 4px solid Highlight;
+  }
+}

@@ -1,0 +1,98 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  padding: 20px 24px 24px;
+  min-width: 380px;
+  color: #1c2733;
+  background: #ffffff;
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.lead {
+  margin: 4px 0 18px;
+  color: #5b6876;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+input {
+  width: 120px;
+  padding: 6px 8px;
+  border: 1px solid #8a96a3;
+  border-radius: 6px;
+  font: inherit;
+}
+
+input[aria-invalid="true"] {
+  border-color: #a3310a;
+  border-width: 2px;
+}
+
+.help,
+.error,
+#status {
+  margin: 4px 0 0;
+  font-size: 13px;
+}
+
+.help {
+  color: #5b6876;
+}
+
+.error {
+  color: #a3310a;
+  font-weight: 600;
+}
+
+.error:empty {
+  display: none;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  padding: 7px 14px;
+  border: 1px solid #8a96a3;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1c2733;
+  font: inherit;
+  cursor: pointer;
+}
+
+button.primary {
+  border-color: #17424d;
+  background: #17424d;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #17424d;
+  outline-offset: 2px;
+}
+
+#status {
+  min-height: 20px;
+  color: #1f5b3f;
+}

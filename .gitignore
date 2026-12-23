@@ -1,0 +1,17 @@
+# Python tools
+__pycache__/
+*.pyc
+
+# Node (nothing is installed, but keep it out if someone does)
+node_modules/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Packed extension builds
+*.zip
+*.crx
+*.pem

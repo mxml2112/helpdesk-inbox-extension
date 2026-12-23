@@ -1,0 +1,247 @@
+/* Summary panel. Used by the extension's side panel and by the demo. */
+
+.hie-panel {
+  box-sizing: border-box;
+  padding: 16px;
+  color: #1c2733;
+  background: #ffffff;
+  font: 13px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.hie-panel *,
+.hie-panel *::before,
+.hie-panel *::after {
+  box-sizing: border-box;
+}
+
+.hie-panel [hidden] {
+  display: none;
+}
+
+.hie-panel-title {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.hie-panel-meta,
+.hie-panel-empty {
+  margin: 4px 0 0;
+  color: #5b6876;
+}
+
+.hie-panel-empty {
+  margin-top: 12px;
+}
+
+.hie-counts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hie-count {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 10px;
+  border: 1px solid #dfe4ea;
+  border-radius: 8px;
+}
+
+.hie-count[data-hie-kind="act_now"] {
+  border-color: #a3310a;
+  background: #fff8f0;
+}
+
+.hie-count-number {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.hie-count-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #44515e;
+  font-size: 12px;
+}
+
+.hie-count[data-hie-kind="act_now"] .hie-mark {
+  color: #a3310a;
+}
+
+.hie-section {
+  margin-top: 16px;
+}
+
+.hie-section-title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+summary.hie-section-title {
+  cursor: pointer;
+  padding: 6px 0;
+  border-top: 1px solid #dfe4ea;
+}
+
+details.hie-section {
+  margin-top: 0;
+}
+
+.hie-sections > details.hie-section:first-of-type {
+  margin-top: 16px;
+}
+
+.hie-list {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hie-list-main {
+  counter-reset: hie-item;
+}
+
+.hie-item {
+  padding: 9px 10px;
+  border: 1px solid #dfe4ea;
+  border-radius: 8px;
+}
+
+.hie-item + .hie-item {
+  margin-top: 6px;
+}
+
+.hie-list-main > .hie-item {
+  position: relative;
+  padding-left: 34px;
+  counter-increment: hie-item;
+}
+
+.hie-list-main > .hie-item::before {
+  content: counter(hie-item);
+  position: absolute;
+  left: 10px;
+  top: 9px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #a3310a;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 17px;
+  text-align: center;
+}
+
+.hie-item p {
+  margin: 0;
+}
+
+.hie-item-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.hie-item-id {
+  font: inherit;
+  font-weight: 700;
+  color: #17424d;
+}
+
+button.hie-item-id {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+button.hie-item-id:focus-visible,
+.hie-copy:focus-visible,
+.hie-panel summary:focus-visible,
+.hie-preview-text:focus-visible {
+  outline: 2px solid #17424d;
+  outline-offset: 2px;
+}
+
+.hie-item-customer {
+  color: #5b6876;
+  font-size: 12px;
+}
+
+.hie-item-subject {
+  font-weight: 600;
+}
+
+.hie-item-line {
+  margin-top: 3px !important;
+  color: #2c3946;
+}
+
+.hie-item-key {
+  display: inline-block;
+  min-width: 34px;
+  color: #5b6876;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hie-none {
+  margin: 8px 0 0;
+  color: #5b6876;
+}
+
+.hie-actions {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #dfe4ea;
+}
+
+.hie-copy {
+  padding: 7px 14px;
+  border: 1px solid #17424d;
+  border-radius: 6px;
+  background: #17424d;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hie-copy:hover {
+  background: #0f3038;
+}
+
+.hie-status {
+  min-height: 18px;
+  margin: 6px 0 0;
+  color: #1f5b3f;
+}
+
+.hie-preview summary {
+  cursor: pointer;
+  color: #44515e;
+}
+
+.hie-preview-text {
+  max-height: 260px;
+  margin: 8px 0 0;
+  padding: 10px;
+  overflow: auto;
+  border: 1px solid #dfe4ea;
+  border-radius: 6px;
+  background: #f4f6f8;
+  font: 12px/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

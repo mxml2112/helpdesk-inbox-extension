@@ -1,0 +1,477 @@
+{
+  "notice": "Synthetic demo data for the fictional Northfield Desk helpdesk. Every company, person, key and message is invented.",
+  "referenceNow": "2026-11-18T14:00:00Z",
+  "currentAgent": "Velma D.",
+  "conversations": [
+    {
+      "id": "ND-1042",
+      "customer": "MXML Snoopy Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "CSV export stops at 500 rows",
+      "priority": "high",
+      "state": "open",
+      "createdAt": "2026-11-18T10:45:00Z",
+      "lastMessage": {
+        "author": "Linus V.",
+        "role": "customer",
+        "at": "2026-11-18T13:10:00Z",
+        "preview": "I tried again with the date filter removed and the file still ends at row 500. We need the full export for a review tomorrow."
+      },
+      "followUpAt": null,
+      "slaDueAt": "2026-11-18T14:45:00Z",
+      "escalation": null,
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1038",
+      "customer": "MXML Calvin Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "SSO login loops back to the sign-in page",
+      "priority": "urgent",
+      "state": "open",
+      "createdAt": "2026-11-17T16:20:00Z",
+      "lastMessage": {
+        "author": "Hobbes W.",
+        "role": "customer",
+        "at": "2026-11-18T11:20:00Z",
+        "preview": "Still looping for everyone in the finance group this morning. Private window makes no difference."
+      },
+      "followUpAt": null,
+      "slaDueAt": "2026-11-18T13:25:00Z",
+      "escalation": { "key": "ENG-311", "updatedAt": "2026-11-18T09:00:00Z" },
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1051",
+      "customer": "MXML Presto Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "Invoice shows the wrong billing address",
+      "priority": "normal",
+      "state": "waiting_customer",
+      "createdAt": "2026-11-17T09:10:00Z",
+      "lastMessage": {
+        "author": "Linus V.",
+        "role": "customer",
+        "at": "2026-11-18T08:40:00Z",
+        "preview": "Here is the address as it should appear. Can the October invoice be reissued as well?"
+      },
+      "followUpAt": null,
+      "slaDueAt": "2026-11-19T08:40:00Z",
+      "escalation": null,
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-1029",
+      "customer": "MXML Garfield Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Scheduled report arrives empty",
+      "priority": "normal",
+      "state": "snoozed",
+      "createdAt": "2026-11-13T11:00:00Z",
+      "lastMessage": {
+        "author": "Lucy V.",
+        "role": "agent",
+        "at": "2026-11-14T16:00:00Z",
+        "preview": "I have changed the schedule to run after the nightly import. I will check Wednesday's run with you."
+      },
+      "followUpAt": "2026-11-18T09:00:00Z",
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-1017",
+      "customer": "MXML Calvin Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Webhook retries arrive out of order",
+      "priority": "high",
+      "state": "waiting_engineering",
+      "createdAt": "2026-11-12T14:30:00Z",
+      "lastMessage": {
+        "author": "Velma D.",
+        "role": "agent",
+        "at": "2026-11-16T10:00:00Z",
+        "preview": "Engineering has the sample payloads. I will write as soon as they have a finding."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": { "key": "ENG-298", "updatedAt": "2026-11-18T11:30:00Z" },
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1009",
+      "customer": "MXML Snoopy Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "Trial extension request",
+      "priority": "low",
+      "state": "waiting_customer",
+      "createdAt": "2026-11-11T15:00:00Z",
+      "lastMessage": {
+        "author": "Lucy V.",
+        "role": "agent",
+        "at": "2026-11-12T09:00:00Z",
+        "preview": "Happy to extend. Could you confirm how many seats the pilot team needs?"
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-1045",
+      "customer": "MXML Garfield Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Two-factor codes not accepted",
+      "priority": "urgent",
+      "state": "open",
+      "createdAt": "2026-11-18T13:40:00Z",
+      "lastMessage": {
+        "author": "Hobbes W.",
+        "role": "customer",
+        "at": "2026-11-18T13:40:00Z",
+        "preview": "Three people on the night shift cannot sign in. The codes from the authenticator app are rejected every time."
+      },
+      "followUpAt": null,
+      "slaDueAt": "2026-11-18T15:40:00Z",
+      "escalation": null,
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1033",
+      "customer": "MXML Presto Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "Import rejects dates in DD/MM format",
+      "priority": "normal",
+      "state": "waiting_engineering",
+      "createdAt": "2026-11-14T10:20:00Z",
+      "lastMessage": {
+        "author": "Linus V.",
+        "role": "customer",
+        "at": "2026-11-17T15:00:00Z",
+        "preview": "Is there a workaround we can use this week? Reformatting forty files by hand is not realistic."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": { "key": "ENG-305", "updatedAt": "2026-11-15T12:00:00Z" },
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-1048",
+      "customer": "MXML Snoopy Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "Attachment upload fails above 10 MB",
+      "priority": "normal",
+      "state": "open",
+      "createdAt": "2026-11-18T09:30:00Z",
+      "lastMessage": {
+        "author": "Linus V.",
+        "role": "customer",
+        "at": "2026-11-18T12:05:00Z",
+        "preview": "The file is 14 MB. The progress bar reaches the end and then the upload is gone."
+      },
+      "followUpAt": null,
+      "slaDueAt": "2026-11-18T20:05:00Z",
+      "escalation": null,
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1040",
+      "customer": "MXML Calvin Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "How to bulk-edit tags",
+      "priority": "low",
+      "state": "waiting_customer",
+      "createdAt": "2026-11-17T13:00:00Z",
+      "lastMessage": {
+        "author": "Velma D.",
+        "role": "agent",
+        "at": "2026-11-17T16:30:00Z",
+        "preview": "Select the rows, then use Edit tags in the toolbar. Tell me if the button is missing for your role."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1036",
+      "customer": "MXML Garfield Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Notification emails land in spam",
+      "priority": "normal",
+      "state": "waiting_customer",
+      "createdAt": "2026-11-15T09:00:00Z",
+      "lastMessage": {
+        "author": "Lucy V.",
+        "role": "agent",
+        "at": "2026-11-16T13:00:00Z",
+        "preview": "Please ask your mail administrator to allow the sender shown in the attached header, then send a test."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-1047",
+      "customer": "MXML Presto Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "API rate limit question",
+      "priority": "normal",
+      "state": "waiting_customer",
+      "createdAt": "2026-11-18T08:50:00Z",
+      "lastMessage": {
+        "author": "Velma D.",
+        "role": "agent",
+        "at": "2026-11-18T10:15:00Z",
+        "preview": "The limit applies per key, not per workspace. How many requests per minute does the nightly job make?"
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1031",
+      "customer": "MXML Snoopy Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "Change the account owner",
+      "priority": "normal",
+      "state": "waiting_customer",
+      "createdAt": "2026-11-14T11:30:00Z",
+      "lastMessage": {
+        "author": "Lucy V.",
+        "role": "agent",
+        "at": "2026-11-15T15:00:00Z",
+        "preview": "For an owner change we need a confirmation from the current owner. Could they reply on this conversation?"
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-1044",
+      "customer": "MXML Calvin Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Renewal quote needed",
+      "priority": "low",
+      "state": "waiting_customer",
+      "createdAt": "2026-11-16T15:10:00Z",
+      "lastMessage": {
+        "author": "Velma D.",
+        "role": "agent",
+        "at": "2026-11-17T09:00:00Z",
+        "preview": "The quote for twelve months is attached. It is valid until the end of the month."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1012",
+      "customer": "MXML Garfield Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Duplicate contacts after sync",
+      "priority": "high",
+      "state": "waiting_engineering",
+      "createdAt": "2026-11-12T08:15:00Z",
+      "lastMessage": {
+        "author": "Lucy V.",
+        "role": "agent",
+        "at": "2026-11-17T11:00:00Z",
+        "preview": "The duplicates are confirmed on our side and the fix is being prepared. Please do not merge them by hand yet."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": { "key": "ENG-289", "updatedAt": "2026-11-16T14:00:00Z" },
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-1021",
+      "customer": "MXML Presto Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "Time zone wrong on exported timestamps",
+      "priority": "normal",
+      "state": "waiting_engineering",
+      "createdAt": "2026-11-12T16:40:00Z",
+      "lastMessage": {
+        "author": "Velma D.",
+        "role": "agent",
+        "at": "2026-11-13T10:00:00Z",
+        "preview": "I can reproduce it: the export uses the server zone. It is with engineering now."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": { "key": "ENG-301", "updatedAt": "2026-11-13T09:30:00Z" },
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1026",
+      "customer": "MXML Snoopy Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "Audit log missing entries for one day",
+      "priority": "high",
+      "state": "waiting_engineering",
+      "createdAt": "2026-11-17T10:00:00Z",
+      "lastMessage": {
+        "author": "Velma D.",
+        "role": "agent",
+        "at": "2026-11-18T09:20:00Z",
+        "preview": "Engineering found the gap and is restoring the entries from the archive. I will confirm when it is complete."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": { "key": "ENG-309", "updatedAt": "2026-11-18T08:50:00Z" },
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1005",
+      "customer": "MXML Calvin Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Printing a report cuts the last column",
+      "priority": "low",
+      "state": "waiting_engineering",
+      "createdAt": "2026-11-09T09:00:00Z",
+      "lastMessage": {
+        "author": "Lucy V.",
+        "role": "agent",
+        "at": "2026-11-10T12:00:00Z",
+        "preview": "Landscape printing works in the meantime. The layout fix is on the engineering list."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": { "key": "ENG-277", "updatedAt": "2026-11-09T15:00:00Z" },
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-1039",
+      "customer": "MXML Garfield Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Calendar integration stopped syncing",
+      "priority": "normal",
+      "state": "snoozed",
+      "createdAt": "2026-11-16T12:00:00Z",
+      "lastMessage": {
+        "author": "Velma D.",
+        "role": "agent",
+        "at": "2026-11-17T14:00:00Z",
+        "preview": "I have reconnected the integration. Let us look at it together on Thursday after two full sync cycles."
+      },
+      "followUpAt": "2026-11-19T09:00:00Z",
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1023",
+      "customer": "MXML Presto Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "Request: add a second workspace admin",
+      "priority": "low",
+      "state": "snoozed",
+      "createdAt": "2026-11-13T14:00:00Z",
+      "lastMessage": {
+        "author": "Lucy V.",
+        "role": "agent",
+        "at": "2026-11-14T10:30:00Z",
+        "preview": "Noted. The new admin starts on the 21st, so I will set it up that morning."
+      },
+      "followUpAt": "2026-11-21T09:00:00Z",
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-1034",
+      "customer": "MXML Snoopy Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "Slow search in the archive",
+      "priority": "normal",
+      "state": "waiting_engineering",
+      "createdAt": "2026-11-14T13:00:00Z",
+      "lastMessage": {
+        "author": "Velma D.",
+        "role": "agent",
+        "at": "2026-11-16T09:40:00Z",
+        "preview": "An index rebuild is planned for Thursday night. I will test the search on Friday morning and report back."
+      },
+      "followUpAt": "2026-11-20T09:00:00Z",
+      "slaDueAt": null,
+      "escalation": { "key": "ENG-303", "updatedAt": "2026-11-15T17:00:00Z" },
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1015",
+      "customer": "MXML Calvin Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Dark mode contrast on charts",
+      "priority": "low",
+      "state": "snoozed",
+      "createdAt": "2026-11-10T10:00:00Z",
+      "lastMessage": {
+        "author": "Lucy V.",
+        "role": "agent",
+        "at": "2026-11-11T11:15:00Z",
+        "preview": "Thank you for the screenshots. The new chart palette ships in the next release; I will check it with you then."
+      },
+      "followUpAt": "2026-11-25T09:00:00Z",
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-0998",
+      "customer": "MXML Garfield Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Cannot reset password from the mobile app",
+      "priority": "normal",
+      "state": "closed",
+      "createdAt": "2026-11-09T08:00:00Z",
+      "lastMessage": {
+        "author": "Lucy V.",
+        "role": "agent",
+        "at": "2026-11-10T09:30:00Z",
+        "preview": "Glad it works after the update. I am closing this conversation."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Lucy V."
+    },
+    {
+      "id": "ND-1002",
+      "customer": "MXML Presto Company",
+      "contact": { "name": "Linus V.", "email": "linus.v@example.com" },
+      "subject": "Dashboard widget shows yesterday's totals",
+      "priority": "high",
+      "state": "closed",
+      "createdAt": "2026-11-10T14:00:00Z",
+      "lastMessage": {
+        "author": "Linus V.",
+        "role": "customer",
+        "at": "2026-11-12T10:10:00Z",
+        "preview": "Thanks, the totals are right again."
+      },
+      "followUpAt": null,
+      "slaDueAt": null,
+      "escalation": null,
+      "assignee": "Velma D."
+    },
+    {
+      "id": "ND-1049",
+      "customer": "MXML Calvin Company",
+      "contact": { "name": "Hobbes W.", "email": "hobbes.w@example.com" },
+      "subject": "Phone call logged: question about saved filters",
+      "priority": "normal",
+      "state": "open",
+      "createdAt": "2026-11-18T12:30:00Z",
+      "lastMessage": null,
+      "followUpAt": null,
+      "slaDueAt": "2026-11-18T18:30:00Z",
+      "escalation": null,
+      "assignee": "Velma D."
+    }
+  ]
+}

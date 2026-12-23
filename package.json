@@ -1,0 +1,11 @@
+{
+  "name": "helpdesk-inbox-extension",
+  "version": "1.0.0",
+  "description": "Read-only browser extension that shows whose turn it is on a helpdesk inbox. Works only on the mock inbox shipped in this repository.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/run-node.mjs"
+  }
+}

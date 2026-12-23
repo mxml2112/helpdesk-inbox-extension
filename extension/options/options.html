@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helpdesk Inbox Extension: thresholds</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>Thresholds</h1>
+    <p class="lead">These two numbers are the only thing the extension stores.</p>
+
+    <form id="form" novalidate>
+      <div class="field">
+        <label for="slaWarningMinutes">SLA warning window (minutes)</label>
+        <input id="slaWarningMinutes" name="slaWarningMinutes" type="number" inputmode="numeric"
+               step="1" aria-describedby="slaWarningMinutes-help slaWarningMinutes-error">
+        <p class="help" id="slaWarningMinutes-help"></p>
+        <p class="error" id="slaWarningMinutes-error" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label for="nudgeAfterDays">Days without a customer reply before a nudge</label>
+        <input id="nudgeAfterDays" name="nudgeAfterDays" type="number" inputmode="numeric"
+               step="1" aria-describedby="nudgeAfterDays-help nudgeAfterDays-error">
+        <p class="help" id="nudgeAfterDays-help"></p>
+        <p class="error" id="nudgeAfterDays-error" role="alert"></p>
+      </div>
+
+      <div class="buttons">
+        <button type="submit" class="primary">Save</button>
+        <button type="button" id="reset">Reset to defaults</button>
+      </div>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

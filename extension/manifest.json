@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "Helpdesk Inbox Extension",
+  "version": "1.0.0",
+  "description": "Shows whose turn it is on each conversation of a helpdesk inbox. Read-only. Works only on the mock inbox shipped with the project.",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Helpdesk Inbox Extension: open the summary",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "panel/panel.html"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": false
+  },
+  "permissions": ["storage", "sidePanel"],
+  "content_scripts": [
+    {
+      "matches": [
+        "http://127.0.0.1/*",
+        "http://localhost/*",
+        "https://mxml2112.github.io/helpdesk-inbox-extension/*"
+      ],
+      "js": ["content.js"],
+      "css": ["core/decorate.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["core/*.js"],
+      "matches": [
+        "http://127.0.0.1/*",
+        "http://localhost/*",
+        "https://mxml2112.github.io/*"
+      ]
+    }
+  ]
+}
