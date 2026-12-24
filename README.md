@@ -173,7 +173,7 @@ Last local run of the browser runner (headless Edge): 83 passed, 0 failed, 0 ski
 
 - One adapter only, for the mock inbox in this repository. It does not work on any real helpdesk product, by design.
 - Not published to any extension store.
-- The automated tests do not load the extension into a browser: the shared logic and the glue code run in headless Edge, the glue against a stub of the `chrome` API (`tests/cases/fake-chrome.js`). The real check is manual. The extension was loaded unpacked in Chrome and tried on the hosted demo with `?demo=external` (row badges, toolbar count, side panel, thresholds) in December 2026; Edge was not tried.
+- The automated tests do not load the extension into a browser: the shared logic and the glue code run in headless Edge, the glue against a stub of the `chrome` API (`tests/cases/fake-chrome.js`). The real check is manual. The extension was loaded unpacked in Chrome and in Edge and tried on the hosted demo with `?demo=external` (row badges, toolbar count, side panel, thresholds) in December 2026.
 - Node was not available on the machine this was written on, so `tests/run-node.mjs` had not been executed before the first CI run. The same case files had passed in the browser runner.
 - The rules trust what the page shows. If the helpdesk keeps showing an SLA time while its clock is paused, the row is still flagged.
 - "Last message" is the last one in the list row. Internal notes are not modelled.
